@@ -6,7 +6,7 @@ The Chebfun V5.0 class diagram can be found below. Roughly speaking, the classes
  * Magenta - ```chebfun2``` classes.
  * Grey - ```chebgui``` classes: classes that handle interaction with the GUI.
  * Mauve - ```chebpref``` classes.
- * Orange - 'utility classes'.
+ * Orange - 'utility' classes.
 
 ![](http://www.gliffy.com/go/publish/image/4249553/L.png)
 
