@@ -3,7 +3,7 @@ The Chebfun V5.0 class diagram can be found below. Roughly speaking, the classes
  * Yellow - 'fun' classes: smooth functions on (a, b).
  * Green - 'onefun' classes": smooth functions on (-1, 1).
  * Red - Differential equations: classes relating to ODE and PDE functionality.
- * Magenta - ```chebfun2``` classes
+ * Magenta - ```chebfun2``` classes.
  * Grey - ```chebgui``` classes: classes that handle interaction with the GUI.
  * Mauve - ```chebpref``` classes.
  * Orange - 'utility classes'.
