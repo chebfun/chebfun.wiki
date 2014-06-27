@@ -9,3 +9,5 @@ The Chebfun V5.0 class diagram can be found below. Roughly speaking, the classes
  * Orange - 'utility classes'.
 
 ![](http://www.gliffy.com/go/publish/image/4249553/L.png)
+
+A larger version of this image is available [here](http://www.gliffy.com/go/publish/image/4249553/L.png).
