@@ -11,7 +11,17 @@ Developer documentation
 
 Chebfun team meeting minutes
 ----
+The Chebfun project is coordinated by a team based mostly at
+Oxford, together (currently) with Toby Driscoll at the University
+of Delaware and Nick Hale at the University of Stellenbosch.
+About once a week, we hold a 75-minute team meeting, normally
+chaired by Nick Trefethen.
 
+This directory contains minutes from these meetings beginning
+in the summer of 2014, with a few items removed that are not
+appropriate for public distribution.
+
+* [28 August 2014](/chebfun/chebfun/wiki/Meeting-minutes:-28-August-2014)
 * [20 August 2014](/chebfun/chebfun/wiki/Meeting-minutes:-20-August-2014)
 * [13 August 2014](/chebfun/chebfun/wiki/Meeting-minutes:-13-August-2014)
 * [30 July 2014](/chebfun/chebfun/wiki/Meeting-minutes:-30-July-2014)
