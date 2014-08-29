@@ -4,7 +4,7 @@ Hrothgar, Hadrien Montanelli, Nick Trefethen, Kuan Xu._
 
 1. **EXAMPLES**
 
-    The tiger's tail (Trefethen).  
+    [The tiger's tail](http://www.chebfun.org/examples/roots/Tiger.html) (Trefethen).  
 
 
 2. **CHEBFUN TEAM**
