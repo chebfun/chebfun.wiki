@@ -45,6 +45,7 @@ Mohsin Javed, Hadrien Montanelli, Nick Trefethen (NYU), Kuan Xu._
 
     Trefethen has asked Jon Cherrie of MathWorks about a possible visit
     Nov. 6 or 27 to help us investigate Chebfun v5 performance concerns.
+
     Hrothgar presented v5 timing experiments, which can be found on
     GitHub as chebfun/chebfun issue #1130.  Here are the 11 cases he found
     of slowdowns worse than 3:
@@ -69,24 +70,26 @@ Mohsin Javed, Hadrien Montanelli, Nick Trefethen (NYU), Kuan Xu._
 
     A longstanding question is whether operations between fourfuns and
     chebfuns should be permitted, with chebfuns as the results.
-    Montanelli has produced a document chebtech_fourtech_montanelli.pdf
+    Montanelli has produced a document `chebtech_fourtech_montanelli.pdf`
     advocating this change, which in particular would allow greater
     flexibility in creating chebops for periodic problems.  After 
     discussion it was agreed to make the change.  Thus for example,
-    if f is a fourfun and g is a chebfun, then h = f+g will work, and
-    h will be a chebfun.  Montanelli will take the lead in making it happen.
+    if `f` is a fourfun and `g` is a chebfun, then `h = f+g` will work, and
+    `h` will be a chebfun.  Montanelli will take the lead in making it happen.
 
   3. _TRIG VS FOUR NAMING_ (Trefethen, Javed, Montanelli, Wright).
 
     The discussion has gone on about using TRIG as our standard prefix for
     everything periodic that users see, such as TRIGCOEFFS, TRIGINTERP,
-    TRIGBARY, TRIGSTRIPPLOT, 'trig' as an alternative option to 'periodic'
+    TRIGBARY, TRIGSTRIPPLOT, `'trig'` as an alternative option to `'periodic'`
     calling sequences, TRIGREMEZ, "trigfun" as an informal term rather than
     "fourfun", "TRIGATAP" as an informal name for the periodic analogue
-    of ATAP, etc.  See chebfun/chebfun issue #1102.  Javed has produced
-    a document recommending TRIG, available as trig_vs_four_javed.pdf in
+    of ATAP, etc.  See
+    [chebfun/chebfun issue #1102](https://github.com/chebfun/chebfun/issues/1102).
+    Javed has produced
+    a document recommending TRIG, available as `trig_vs_four_javed.pdf` in
     the dropbox.  Wright has produced a document discussing various options
-    but not objecting to TRIG, available as trig_vs_four_wright.pdf in the
+    but not objecting to TRIG, available as `trig_vs_four_wright.pdf` in the
     dropbox.  Trefethen feels strongly about keeping things easy for users
     to remember and accordingly votes for TRIG.  Montanelli sees arguments on
     both sides.  (We all agree that "Fourier spectral methods" is the
@@ -135,11 +138,11 @@ Mohsin Javed, Hadrien Montanelli, Nick Trefethen (NYU), Kuan Xu._
   what ways should we deviate from FIRPM?
 
   Aurentz outlined a project he did with a physics undergraduate
-  at Boise State this summer on computation of Schrodinger eigenstates
+  at Boise State this summer on computation of Schrödinger eigenstates
   in Chebfun.  This worked very well on bounded domains, not so well
   on unbounded domains.  At the next meeting he may tell us more.
 
 
 5. **NEXT MEETING**
 
-  Thursday, Oct 2, 3:15-4:30
+  Thursday, Oct 2, 3:15–4:30
