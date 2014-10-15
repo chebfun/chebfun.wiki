@@ -7,7 +7,7 @@ Developer documentation
 
 * Chebfun [V5 class diagram](/chebfun/chebfun/wiki/Class-diagram)
 * Chebfun [coding style conventions](/chebfun/chebfun/wiki/Coding-style-conventions)
-
+* [Adding demos to ```chebgui```](/chebfun/chebfun/wiki/Adding-demos-to-chebgui)
 
 Chebfun team meeting minutes
 ----
