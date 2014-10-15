@@ -1,6 +1,6 @@
 This document describes how demo can be added to the collection in Chebgui.
 
-Every Chebgui demo is stored in a ```.guifile```, which can be found in the ```chebguiDemos``` folder in the Chebfun trunk folder. They are sorted into folders corresponding to boundary-value problems, eigenvalue problems, initial value problems, and partial differential equations.
+Every ```chebgui``` demo is stored in a ```.guifile```, which can be found in the ```chebguiDemos``` folder in the Chebfun trunk folder. They are sorted into folders corresponding to boundary-value problems, eigenvalue problems, initial value problems, and partial differential equations.
 
 Each ```.guifile``` is a complete description of the problem it specifies. A ```.guifile``` includes:
 
