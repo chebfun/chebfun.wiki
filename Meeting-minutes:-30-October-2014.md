@@ -84,7 +84,7 @@ Status of trigfun-related sections of the Guide.
 
 Trefethen in collaboration with Hashemi:  
 beginning to think again about the constructor and epslevels.  
-See `dicsussion_documents/14-constructorOcto30_2014.pdf`.
+See `discussion_documents/14-constructorOcto30_2014.pdf`.
 
 
 ## 6. Meetings next week
