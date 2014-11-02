@@ -2,7 +2,6 @@
 * Developer documentation
   * [Class diagram](/chebfun/chebfun/wiki/Class diagram)
   * [Coding style conventions](/chebfun/chebfun/wiki/Coding-style-conventions)
-  * [Adding demos to ```chebgui```](/chebfun/chebfun/wiki/Adding-demos-to-chebgui)
 * Latest meeting minutes
   * [30 October 2014](/chebfun/chebfun/wiki/Meeting-minutes:-30-October-2014)
   * [23 October 2014](/chebfun/chebfun/wiki/Meeting-minutes:-23-October-2014)
