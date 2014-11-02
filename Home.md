@@ -7,6 +7,7 @@ Developer documentation
 
 * Chebfun [V5 class diagram](/chebfun/chebfun/wiki/Class-diagram)
 * Chebfun [coding style conventions](/chebfun/chebfun/wiki/Coding-style-conventions)
+* [Chebfun v5 software architecture](Chebfun-v5-software-architecture)
 
 Chebfun team meeting minutes
 ----
