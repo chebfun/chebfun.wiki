@@ -1,4 +1,3 @@
 The [class diagram](Class diagram) is a visual schematic of the Chebfun's software architecture. Chebfun comprises over 40 classes, but the class diagram does not represent the relative importance of various classes — many classes (e.g. `chebdouble`) are simply helper classes or placeholders for abstraction, while a smaller number (e.g. `chebtech1`, `chebtech2`, and `trigtech`) contain most of the computational algorithms. For developers interested in learning more about the specifics of the software architecture, a document is available:
 
-- [Chebfun V5 Software Architecture (PDF)](https://www.dropbox.com/s/81gz5wtxo9e7nx8/v5architecture.pdf?dl=0)
-
+- [Chebfun V5 Software Architecture (PDF)](https://www.dropbox.com/s/ezeso2d7gv15n2u/v5architecture.pdf?dl=0)
