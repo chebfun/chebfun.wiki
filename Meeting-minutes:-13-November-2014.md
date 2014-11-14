@@ -1,6 +1,6 @@
 _Attendees: Jared Aurentz, Anthony Austin, Asgeir Birkisson, Toby Driscoll
 (Delaware), Behnam Hashemi, Hrothgar, Mohsin Javed, Hadrien Montanelli, Mikael
-Slevinsky, Nick Trefethen, Kuan Xu; also Chebfun alumnus Richardo Pachon._
+Slevinsky, Nick Trefethen, Kuan Xu; also Chebfun alumnus Ricardo Pachon._
 
 ## 1. Examples
 
