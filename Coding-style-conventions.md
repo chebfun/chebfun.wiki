@@ -435,6 +435,10 @@ While referring to `Inf` or `NaN` in comments, capitalization will never be
 used. On the other hand, within comments the key-words `true` and `false` will
 always be referred to as `TRUE` and `FALSE`.
 
+## Referring to an Interval in Comments
+
+When we're referring to a mathematical interval in a comment, we write [a,b], not [a, b].
+
 ## Warnings in Comments
 
 We sometimes come across situations where we find a partial fix or an
