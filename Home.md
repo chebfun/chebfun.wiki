@@ -21,6 +21,7 @@ This directory contains minutes from these meetings beginning
 in the summer of 2014, with a few items removed that are not
 appropriate for public distribution.
 
+* [1 April 2015](/chebfun/chebfun/wiki/Meeting-minutes:-1-April-2015)
 * [4 March 2015](/chebfun/chebfun/wiki/Meeting-minutes:-4-March-2015)
 * [18 February 2015](/chebfun/chebfun/wiki/Meeting-minutes:-18-February-2015)
 * [27 November 2014](/chebfun/chebfun/wiki/Meeting-minutes:-27-November-2014)
