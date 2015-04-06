@@ -4,6 +4,7 @@
   * [Coding style conventions](/chebfun/chebfun/wiki/Coding-style-conventions)
   * [Chebfun v5 software architecture](Chebfun-v5-software-architecture)
 * Latest meeting minutes
+  * [1 April 2015](/chebfun/chebfun/wiki/Meeting-minutes:-1-April-2015)
   * [4 March 2015](/chebfun/chebfun/wiki/Meeting-minutes:-4-March-2015)
   * [18 February 2015](/chebfun/chebfun/wiki/Meeting-minutes:-18-February-2015)
   * [27 November 2014](/chebfun/chebfun/wiki/Meeting-minutes:-27-November-2014)
