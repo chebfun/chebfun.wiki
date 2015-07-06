@@ -185,7 +185,7 @@ isHappy = (a == b) && all(c)
 ```
 instead of 
 ```
-isNotHappy = a == b && all(c)
+isHappy = a == b && all(c)
 ```
 
 ## Making Blocks of Code
@@ -193,9 +193,9 @@ isNotHappy = a == b && all(c)
 The `%%` sign breaks a Matlab file into blocks which are called _cells_. When
 the cursor is moved within a single cell in the Matlab editor, the cell is
 highlighted, creating a visual aid to help concentrate on a particular part of
-the code. Chebfun programs should be divided into cells (typically less than
-20 lines). This improves modularisation and readability within a single file,
-not only at the visual level but also at the logical level.
+the code. Chebfun programs encouraged to divide their code into cells (typically 
+less than 20 lines). This improves modularization and readability within a 
+single file, not only at the visual level but also at the logical level.
 
 ## File Layouts
 
@@ -363,7 +363,7 @@ letter and ending with a full stop or English phrases ending with a colon.
 ## Commenting Control Structures
 
 - **Branching Statements.** This is how our standard `if` statement should
-  look like:
+  look:
   ```
   % This if statement does this and that.
   if ( a == b )
