@@ -2,7 +2,7 @@
 
 This document is mainly intended for Chebfun developers. The aim is to provide
 guidelines for coding style in Chebfun. While it is true that there are
-concrete programming principles which are regarded useful by a vast majority
+concrete programming principles which are regarded as useful by a vast majority
 of experienced programmers, it is also true that a great number of programming
 “principles” are a matter of taste. We hope that with the passage of time,
 these guidelines will evolve and become a list of principles derived from
@@ -10,8 +10,8 @@ reasons rather than tastes and a consensus on these principles among the
 current Chebfun team (at least) will be reached.
 
 A good Chebfun developer has to be a good Matlab programmer. Therefore, while
-some guiding principles may be universally true for Chebfun, others are Matlab
-specific.
+some guiding principles may be peculiar to Chebfun, others apply generally to 
+Matlab.
 
 **Disclaimer:** No claim of originality is being made in this document. Most
 principles and maxims are adopted from various books and on-line resources. A
