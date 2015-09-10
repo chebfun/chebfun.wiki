@@ -70,6 +70,14 @@ readability and portability of the code.
   ```
   Commas and semicolons will never be preceded by a space.
 
+  The use of white space padding at the start and end of the vector is left to the 
+  discretion of the author. For example, both of the following are valid:
+  ```
+  rowVa = [ 1, 2, 3 ];
+  rowVb = [1, 2, 3];
+  ```
+
+
 - **Terminating statements:** Semicolons are frequently used to terminate a
   statement. However, if a statement is _silent_, giving no output on the
   command line, then it should not be terminated by a semicolon. For example
