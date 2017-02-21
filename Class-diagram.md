@@ -1,4 +1,4 @@
-![](http://www.gliffy.com/go/publish/image/4249553/L.png)
+https://www.gliffy.com/go/publish/4249553
 
 Legend:
 
@@ -10,5 +10,3 @@ Legend:
  * Grey — ```chebgui``` classes for handling interaction with the GUI.
  * Mauve — ```chebpref``` classes for handling user preferences.
  * Orange — ```utility``` classes.
-
-A larger version of this image is available [here](http://www.gliffy.com/go/publish/image/4249553/L.png).
