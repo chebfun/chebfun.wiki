@@ -1,4 +1,4 @@
-https://www.gliffy.com/go/publish/4249553
+www.gliffy.com/go/share/sy31u8ibp5oqfv8eac26
 
 Legend:
 
